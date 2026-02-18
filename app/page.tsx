@@ -56,7 +56,7 @@ export default function Portfolio() {
   { 
     name: "AWS", 
     icon: Cloud, 
-    level: "Advanced",
+    level: "Intermediate",
     description: "Hands-on experience with EC2, S3, IAM, RDS, and deploying scalable cloud architectures."
   },
   { 
@@ -74,19 +74,19 @@ export default function Portfolio() {
   { 
     name: "Kubernetes", 
     icon: Server, 
-    level: "Advanced",
+    level: "Intermediate",
     description: "Deploying and managing containerized applications with pods, services, and cluster configurations."
   },
   { 
     name: "Terraform", 
     icon: Globe, 
-    level: "Advanced",
+    level: "Intermediate",
     description: "Writing Infrastructure as Code to provision and manage cloud resources efficiently."
   },
   { 
     name: "Docker", 
     icon: Server, 
-    level: "Advanced",
+    level: "Intermediate",
     description: "Building, optimizing, and deploying containerized applications for scalable environments."
   }
 ]
@@ -264,7 +264,7 @@ I’m an IT student with a strong passion for cloud computing and building scala
         </div>
 
         <div className="container max-w-6xl mx-auto relative z-10">
-          <h2 className="text-3xl font-bold text-center mb-12">Featured Projects</h2>
+          <h2 className="text-3xl font-bold text-center mb-12"> Projects</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {projects.map((project, index) => (
               <Card
@@ -339,7 +339,7 @@ I’m an IT student with a strong passion for cloud computing and building scala
       {/* Certifications Section */}
       <section id="certifications" className="py-16 px-4 bg-gradient-to-b from-secondary/30 to-secondary/60 relative">
         <div className="container max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold text-center mb-12">Professional Certifications</h2>
+          <h2 className="text-3xl font-bold text-center mb-12"> Certificates</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {certifications.map((cert, index) => (
               <Card
