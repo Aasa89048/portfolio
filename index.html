@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ahmed Suliman - Cloud Engineer Portfolio">
+    <meta name="theme-color" content="#2563eb">
+    <title>Ahmed Suliman - Cloud Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                    <span class="logo-text">Ahmed Suliman</span>
+                </div>
+                <nav class="nav-menu">
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#certifications" class="nav-link">Certifications</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-gradient"></div>
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+
+        <div class="container hero-container">
+            <div class="hero-grid">
+                <!-- PROFILE SECTION: CUSTOMIZE YOUR PROFILE PICTURE -->
+                <!-- Instructions: Replace the placeholder icon with your profile image -->
+                <!-- To add your profile picture: 
+                     1. Replace the <svg> block with: <img src="your-profile-image.jpg" alt="Ahmed Suliman" class="profile-image">
+                     2. Add this CSS to styles.css:
+                        .profile-image { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; } -->
+                <div class="hero-profile">
+                    <div class="profile-circle">
+                      <img src="profileimage.jpeg" alt="Ahmed Suliman" class="profile-image">
+                        <p class="profile-text">Click to add your profile picture</p>
+                    </div>
+                </div>
+
+                <!-- BIO SECTION: CUSTOMIZE YOUR GREETING AND PROFESSION -->
+                <!-- To modify: Change the greeting text and profession title below -->
+                <div class="hero-bio">
+                    <div class="hero-intro">
+                        <p class="greeting">Hi there, I am Ahmed Suliman</p>
+                        <p class="profession">Cloud Engineer</p>
+                    </div>
+
+                    <!-- UPDATE YOUR BIO: Replace the text below with your own description -->
+                    <p class="bio-text">
+                        I'm a passionate B.tech(IT) Student, interested in learning cloud tech and building AWS-based cloud solutions
+                        
+
+                    <!-- BUTTONS & LINKS: Add your resume link and social media URLs -->
+                    <!-- To customize:
+                         1. Resume: Add href="your-resume.pdf" to the Download Resume button
+                         2. Email: Add onclick="window.location.href='mailto:your-email@example.com'"
+                         3. LinkedIn: Add onclick="window.open('https://linkedin.com/in/yourprofile')"
+                         4. GitHub: Add onclick="window.open('https://github.com/yourprofile')" -->
+                    <div class="cta-buttons">
+                        <button class="btn btn-primary" onclick="alert('Add your resume link in the button onclick attribute')">Download Resume</button>
+
+                        <div class="social-buttons">
+                            <button class="btn btn-secondary" onclick="alert('Add your email in the button onclick attribute')">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                                Email
+                            </button>
+                            <button class="btn btn-secondary" onclick="alert('Add your LinkedIn URL in the button onclick attribute')">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.39v-1.2h-2.44v8.5h2.45V9.13c0-.55.49-1.04 1.04-1.04.57 0 1.04.47 1.04 1.04v8.37h2.44M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69-.93 0-1.69.76-1.69 1.69 0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.5H5.5v8.5h2.77z"></path>
+                                </svg>
+                                LinkedIn
+                            </button>
+                            <button class="btn btn-secondary" onclick="alert('Add your GitHub URL in the button onclick attribute')">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
+                                </svg>
+                                GitHub
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="projects-bg"></div>
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- PROJECT 1: CUSTOMIZE YOUR PROJECT DETAILS -->
+                <!-- To modify: Update title, description, technologies, and links below
+                     To add project image: Add this after the project-header:
+                     <img src="project1-image.jpg" alt="Project name" class="project-image" style="width: 100%; border-radius: 8px; margin: 1rem 0;"> -->
+                <div class="project-card featured">
+                    <div class="project-header">
+                        <h3 class="project-title">Multi-Cloud Infrastructure Platform</h3>
+                        <span class="badge">Featured</span>
+                    </div>
+                    <!-- PROJECT IMAGE PLACEHOLDER: Replace with your actual project image -->
+                    <div class="project-image-placeholder" style="width: 100%; height: 200px; background: linear-gradient(135deg, #e0e7ff 0%, #f0f4ff 100%); border-radius: 8px; margin: 1rem 0; display: flex; align-items: center; justify-content: center; color: #6366f1; font-weight: 500;">Upload Project Image Here</div>
+                    <p class="project-description">
+                        Automated deployment and management system across AWS, Azure, and GCP with Terraform and Kubernetes orchestration.
+                    </p>
+                    <div class="project-tech">
+                        <p class="tech-label">Built With</p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">AWS</span>
+                            <span class="tech-badge">Azure</span>
+                            <span class="tech-badge">GCP</span>
+                            <span class="tech-badge">Terraform</span>
+                            <span class="tech-badge">Kubernetes</span>
+                            <span class="tech-badge">Docker</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <button class="btn btn-action" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#2563eb'">View Project</button>
+                        <button class="btn btn-secondary-small">Repository</button>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: CUSTOMIZE YOUR PROJECT DETAILS -->
+                <div class="project-card featured">
+                    <div class="project-header">
+                        <h3 class="project-title">Serverless Data Pipeline</h3>
+                        <span class="badge">Featured</span>
+                    </div>
+                    <!-- PROJECT IMAGE PLACEHOLDER: Replace with your actual project image -->
+                    <div class="project-image-placeholder" style="width: 100%; height: 200px; background: linear-gradient(135deg, #e0e7ff 0%, #f0f4ff 100%); border-radius: 8px; margin: 1rem 0; display: flex; align-items: center; justify-content: center; color: #6366f1; font-weight: 500;">Upload Project Image Here</div>
+                    <p class="project-description">
+                        Real-time data processing pipeline using AWS Lambda, API Gateway, and DynamoDB with automated scaling.
+                    </p>
+                    <div class="project-tech">
+                        <p class="tech-label">Built With</p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">AWS Lambda</span>
+                            <span class="tech-badge">API Gateway</span>
+                            <span class="tech-badge">DynamoDB</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">CloudWatch</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <button class="btn btn-action" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#2563eb'">View Project</button>
+                        <button class="btn btn-secondary-small">Repository</button>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: CUSTOMIZE YOUR PROJECT DETAILS -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Cloud Security Monitoring</h3>
+                    </div>
+                    <!-- PROJECT IMAGE PLACEHOLDER: Replace with your actual project image -->
+                    <div class="project-image-placeholder" style="width: 100%; height: 200px; background: linear-gradient(135deg, #e0e7ff 0%, #f0f4ff 100%); border-radius: 8px; margin: 1rem 0; display: flex; align-items: center; justify-content: center; color: #6366f1; font-weight: 500;">Upload Project Image Here</div>
+                    <p class="project-description">
+                        Comprehensive security monitoring solution with automated threat detection and compliance reporting.
+                    </p>
+                    <div class="project-tech">
+                        <p class="tech-label">Built With</p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">AWS Security Hub</span>
+                            <span class="tech-badge">CloudTrail</span>
+                            <span class="tech-badge">GuardDuty</span>
+                            <span class="tech-badge">Splunk</span>
+                            <span class="tech-badge">Python</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <button class="btn btn-action" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#2563eb'">View Project</button>
+                        <button class="btn btn-secondary-small">Repository</button>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: CUSTOMIZE YOUR PROJECT DETAILS -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Microservices Architecture</h3>
+                    </div>
+                    <!-- PROJECT IMAGE PLACEHOLDER: Replace with your actual project image -->
+                    <div class="project-image-placeholder" style="width: 100%; height: 200px; background: linear-gradient(135deg, #e0e7ff 0%, #f0f4ff 100%); border-radius: 8px; margin: 1rem 0; display: flex; align-items: center; justify-content: center; color: #6366f1; font-weight: 500;">Upload Project Image Here</div>
+                    <p class="project-description">
+                        Scalable microservices platform with service mesh, monitoring, and CI/CD automation.
+                    </p>
+                    <div class="project-tech">
+                        <p class="tech-label">Built With</p>
+                        <div class="tech-badges">
+                            <span class="tech-badge">Kubernetes</span>
+                            <span class="tech-badge">Istio</span>
+                            <span class="tech-badge">Prometheus</span>
+                            <span class="tech-badge">Grafana</span>
+                            <span class="tech-badge">Jenkins</span>
+                            <span class="tech-badge">Go</span>
+                        </div>
+                    </div>
+                    <div class="project-actions">
+                        <button class="btn btn-action" onmouseover="this.style.backgroundColor='#1d4ed8'" onmouseout="this.style.backgroundColor='#2563eb'">View Project</button>
+                        <button class="btn btn-secondary-small">Repository</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION: ADD YOUR CERTIFICATE IMAGES AND LINKS -->
+    <section id="certifications" class="certifications-section">
+        <div class="container">
+            <h2 class="section-title">Professional Certifications</h2>
+            <!-- To customize: Update certificate details and add image links below -->
+            <div class="certifications-grid">
+                <!-- CERTIFICATE 1: CUSTOMIZE DETAILS AND ADD IMAGE -->
+                <div class="cert-card">
+                    <!-- CERTIFICATE IMAGE PLACEHOLDER: Replace with your actual certificate image -->
+                    <div class="cert-image-placeholder" style="width: 100%; height: 150px; background: linear-gradient(135deg, #fef3c7 0%, #fef08a 100%); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: #b45309; font-weight: 500;">Upload Certificate Image Here</div>
+                    <div class="cert-header">
+                        <span class="cert-badge">SAP-C02</span>
+                        <span class="cert-year">2023</span>
+                    </div>
+                    <h3 class="cert-title">AWS Solutions Architect Professional</h3>
+                    <p class="cert-issuer">Amazon Web Services</p>
+                    <button class="btn btn-cert" onclick="alert('Add your certificate link here')">View Certificate</button>
+                </div>
+
+                <!-- CERTIFICATE 2: CUSTOMIZE DETAILS AND ADD IMAGE -->
+                <div class="cert-card">
+                    <div class="cert-image-placeholder" style="width: 100%; height: 150px; background: linear-gradient(135deg, #fef3c7 0%, #fef08a 100%); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: #b45309; font-weight: 500;">Upload Certificate Image Here</div>
+                    <div class="cert-header">
+                        <span class="cert-badge">AZ-305</span>
+                        <span class="cert-year">2023</span>
+                    </div>
+                    <h3 class="cert-title">Azure Solutions Architect Expert</h3>
+                    <p class="cert-issuer">Microsoft</p>
+                    <button class="btn btn-cert" onclick="alert('Add your certificate link here')">View Certificate</button>
+                </div>
+
+                <!-- CERTIFICATE 3: CUSTOMIZE DETAILS AND ADD IMAGE -->
+                <div class="cert-card">
+                    <div class="cert-image-placeholder" style="width: 100%; height: 150px; background: linear-gradient(135deg, #fef3c7 0%, #fef08a 100%); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: #b45309; font-weight: 500;">Upload Certificate Image Here</div>
+                    <div class="cert-header">
+                        <span class="cert-badge">PCA</span>
+                        <span class="cert-year">2022</span>
+                    </div>
+                    <h3 class="cert-title">Google Cloud Professional Cloud Architect</h3>
+                    <p class="cert-issuer">Google Cloud</p>
+                    <button class="btn btn-cert" onclick="alert('Add your certificate link here')">View Certificate</button>
+                </div>
+
+                <!-- CERTIFICATE 4: CUSTOMIZE DETAILS AND ADD IMAGE -->
+                <div class="cert-card">
+                    <div class="cert-image-placeholder" style="width: 100%; height: 150px; background: linear-gradient(135deg, #fef3c7 0%, #fef08a 100%); border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; color: #b45309; font-weight: 500;">Upload Certificate Image Here</div>
+                    <div class="cert-header">
+                        <span class="cert-badge">CKA</span>
+                        <span class="cert-year">2023</span>
+                    </div>
+                    <h3 class="cert-title">Certified Kubernetes Administrator</h3>
+                    <p class="cert-issuer">Cloud Native Computing Foundation</p>
+                    <button class="btn btn-cert" onclick="alert('Add your certificate link here')">View Certificate</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION: CUSTOMIZE YOUR TECHNICAL SKILLS -->
+    <!-- To add/remove skills: Duplicate or delete a skill-card block below
+         To modify skill levels: Change "Expert" or "Advanced" in the skill-level span -->
+    <section id="skills" class="skills-section">
+        <div class="skills-blob skills-blob-1"></div>
+        <div class="skills-blob skills-blob-2"></div>
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-list">
+                <div class="skill-card">
+                    <div class="skill-icon">☁️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">AWS</h4>
+                        <p class="skill-description">Extensive production experience with advanced optimization and best practices</p>
+                    </div>
+                    <span class="skill-level">Expert</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">☁️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Azure</h4>
+                        <p class="skill-description">Strong working knowledge with practical implementation skills</p>
+                    </div>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">☁️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Google Cloud</h4>
+                        <p class="skill-description">Strong working knowledge with practical implementation skills</p>
+                    </div>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🖥️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Kubernetes</h4>
+                        <p class="skill-description">Extensive production experience with advanced optimization and best practices</p>
+                    </div>
+                    <span class="skill-level">Expert</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Terraform</h4>
+                        <p class="skill-description">Extensive production experience with advanced optimization and best practices</p>
+                    </div>
+                    <span class="skill-level">Expert</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🖥️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Docker</h4>
+                        <p class="skill-description">Extensive production experience with advanced optimization and best practices</p>
+                    </div>
+                    <span class="skill-level">Expert</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">MongoDB</h4>
+                        <p class="skill-description">Strong working knowledge with practical implementation skills</p>
+                    </div>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">PostgreSQL</h4>
+                        <p class="skill-description">Strong working knowledge with practical implementation skills</p>
+                    </div>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">🔒</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">Security</h4>
+                        <p class="skill-description">Strong working knowledge with practical implementation skills</p>
+                    </div>
+                    <span class="skill-level">Advanced</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <div class="skill-content">
+                        <h4 class="skill-name">DevOps</h4>
+                        <p class="skill-description">Extensive production experience with advanced optimization and best practices</p>
+                    </div>
+                    <span class="skill-level">Expert</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION: UPDATE CONTACT INFORMATION AND LINKS -->
+    <!-- To modify: Update phone number, email, LinkedIn, and GitHub links below -->
+    <section id="contact" class="contact-section">
+        <div class="contact-gradient"></div>
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-text">
+                Ready to discuss your next cloud project? I'd love to hear from you and explore how we can work together.
+            </p>
+
+            <!-- UPDATE YOUR PHONE NUMBER HERE -->
+            <div class="contact-info">
+                <span>📞 +1 (555) 123-4567</span>
+            </div>
+
+            <!-- UPDATE YOUR CONTACT LINKS: Add email, LinkedIn, and GitHub URLs in the onclick attributes -->
+            <div class="contact-buttons">
+                <button class="btn btn-contact" onclick="alert('Add your email in the onclick attribute: mailto:your-email@example.com')">
+                    <svg class="btn-icon-small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    Email Me
+                </button>
+                <button class="btn btn-contact" onclick="alert('Add your LinkedIn URL in the onclick attribute: https://linkedin.com/in/yourprofile')">
+                    <svg class="btn-icon-small" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.39v-1.2h-2.44v8.5h2.45V9.13c0-.55.49-1.04 1.04-1.04.57 0 1.04.47 1.04 1.04v8.37h2.44M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69-.93 0-1.69.76-1.69 1.69 0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.5H5.5v8.5h2.77z"></path>
+                    </svg>
+                    LinkedIn
+                </button>
+                <button class="btn btn-contact" onclick="alert('Add your GitHub URL in the onclick attribute: https://github.com/yourprofile')">
+                    <svg class="btn-icon-small" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path>
+                    </svg>
+                    GitHub
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Ahmed Suliman. Built with HTML, CSS & JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
