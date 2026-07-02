@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Github, Linkedin, Mail, ExternalLink, Cloud, ArrowLeft, Server, Database, Shield } from "lucide-react"
+import { ExternalLink, Cloud, ArrowLeft, Server, Database, Shield } from "lucide-react"
 import Link from "next/link"
 
 export default function CloudLMSProject() {
@@ -384,50 +384,7 @@ export default function CloudLMSProject() {
         </div>
       </section>
 
-      {/* Implementation Challenges */}
-      <section id="challenges" className="py-16 px-4 bg-gradient-to-b from-secondary/30 to-secondary/60 relative">
-        <div className="container max-w-4xl mx-auto">
-          <h2 className="text-3xl font-bold mb-12">Challenges & Solutions</h2>
-          <div className="space-y-6">
-            <Card className="border border-blue-600/15">
-              <CardHeader>
-                <CardTitle className="text-lg">IAM Permission Restrictions</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground">
-                <p className="mb-2"><strong>Challenge:</strong> AWS Academy sandbox limited IAM permissions, preventing admin user creation with full resource access.</p>
-                <p><strong>Solution:</strong> Worked within restricted permissions, leveraging pre-configured IAM roles to maintain security while achieving project objectives.</p>
-              </CardContent>
-            </Card>
-            <Card className="border border-blue-600/15">
-              <CardHeader>
-                <CardTitle className="text-lg">Load Balancer Health Checks</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground">
-                <p className="mb-2"><strong>Challenge:</strong> EC2 instances were marked unhealthy, preventing traffic routing through the ALB.</p>
-                <p><strong>Solution:</strong> Configured proper health check endpoints, verified security group rules allowing ALB to reach application ports, and ensured application responded correctly to health probes.</p>
-              </CardContent>
-            </Card>
-            <Card className="border border-blue-600/15">
-              <CardHeader>
-                <CardTitle className="text-lg">Security Group Configuration</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground">
-                <p className="mb-2"><strong>Challenge:</strong> Network connectivity issues prevented communication between VPC components.</p>
-                <p><strong>Solution:</strong> Configured inbound/outbound rules for ALB ↔ EC2 communication, ALB ↔ internet traffic, EC2 ↔ RDS database queries, and S3 access patterns.</p>
-              </CardContent>
-            </Card>
-            <Card className="border border-blue-600/15">
-              <CardHeader>
-                <CardTitle className="text-lg">CloudFront Distribution Propagation</CardTitle>
-              </CardHeader>
-              <CardContent className="text-muted-foreground">
-                <p className="mb-2"><strong>Challenge:</strong> CloudFront distribution took time to propagate across edge locations.</p>
-                <p><strong>Solution:</strong> Configured cache invalidation policies, understood propagation timelines, and tested distribution endpoints for content delivery validation.</p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+
 
       {/* Results */}
       <section id="results" className="py-16 px-4 relative">
@@ -474,39 +431,7 @@ export default function CloudLMSProject() {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="py-16 px-4 relative">
-        <div className="container max-w-2xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-6">Interested in Cloud Architecture?</h2>
-          <p className="text-muted-foreground mb-8 text-balance leading-relaxed">
-            This project demonstrates practical cloud engineering skills and best practices for building scalable, reliable systems on AWS. Let's discuss how these patterns can be applied to your next project.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              asChild
-              size="lg"
-              style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
-              className="font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg active:scale-95"
-            >
-              <a href="https://github.com/Aasa89048" target="_blank" rel="noopener noreferrer">
-                <Github className="mr-2 h-4 w-4" />
-                View GitHub
-              </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="border-blue-600/20 hover:bg-blue-600/8 font-medium"
-            >
-              <a href="/#contact">
-                <Mail className="mr-2 h-4 w-4" />
-                Get in Touch
-              </a>
-            </Button>
-          </div>
-        </div>
-      </section>
+
 
       {/* Back to Portfolio */}
       <section className="py-8 px-4 border-t border-blue-600/10">

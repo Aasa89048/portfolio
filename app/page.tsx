@@ -305,6 +305,7 @@ I’m an IT student with a strong passion for cloud computing and building scala
                   <div className="flex gap-3 pt-2 pl-4">
                     <Button
   asChild
+  variant="default"
   size="sm"
   style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
   className="flex-1 font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg active:scale-95"
