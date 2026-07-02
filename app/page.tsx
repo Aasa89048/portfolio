@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Github, Linkedin, Mail, ExternalLink, Cloud, Server, Database, Shield, Zap, Globe, Phone } from "lucide-react"
-import { link } from "fs"
+import Link from "next/link"
 
 export default function Portfolio() {
   const scrollToSection = (sectionId: string) => {
@@ -29,8 +29,8 @@ export default function Portfolio() {
       description:
         "used AWS core services to design and deploy a lightwieght learning management system.",
       technologies: ["AWS Lambda", "S3", "EC2", "CloudWatch"],
-      link: "https://docs.google.com/document/d/1Bdw29MalInBsPucIvcA4-Pw7FGmJZP8T/edit?usp=sharing&ouid=100066086990326253754&rtpof=true&sd=true",
-      github: "https://docs.google.com/document/d/1Bdw29MalInBsPucIvcA4-Pw7FGmJZP8T/edit?usp=sharing&ouid=100066086990326253754&rtpof=true&sd=true",
+      link: "/projects/cloud-lms",
+      github: "https://github.com/Aasa89048",
       featured: true,
     },
     {
@@ -309,24 +309,39 @@ I’m an IT student with a strong passion for cloud computing and building scala
   style={{ backgroundColor: "#2563eb", color: "#ffffff" }}
   className="flex-1 font-medium transition-all duration-300 transform hover:scale-105 hover:shadow-lg active:scale-95"
 >
-  <a
-    href={project.link}
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center justify-center"
-  >
-    <ExternalLink className="mr-2 h-4 w-4" />
-    View Project
-  </a>
+  {project.link.startsWith("http") ? (
+    <a
+      href={project.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex items-center justify-center w-full h-full"
+    >
+      <ExternalLink className="mr-2 h-4 w-4" />
+      View Project
+    </a>
+  ) : (
+    <Link href={project.link} className="flex items-center justify-center w-full h-full">
+      <ExternalLink className="mr-2 h-4 w-4" />
+      View Project
+    </Link>
+  )}
 </Button>
 
                     <Button
+                      asChild
                       variant="outline"
                       size="sm"
                       className="flex-1 border-slate-600/25 text-slate-600 hover:bg-slate-600/8 hover:border-slate-600/40 transition-all duration-300 font-medium bg-transparent hover:text-slate-600"
                     >
-                      <Github className="mr-2 h-4 w-4" />
-                      Repository
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center"
+                      >
+                        <Github className="mr-2 h-4 w-4" />
+                        Repository
+                      </a>
                     </Button>
                   </div>
                 </CardContent>
